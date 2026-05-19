@@ -19,9 +19,12 @@ using System.Runtime.InteropServices;
 
                 //hacemos el descuento
                 bebida1.Descuento(10);
+                bebida2.Descuento(25);
+                bebida3.Descuento(35);
 
-                //Mostrar resultados
-                Console.WriteLine(bebida1.preparar());
+
+            //Mostrar resultados
+            Console.WriteLine(bebida1.preparar());
                 Console.WriteLine(bebida1.Descripcion());
 
                 Console.WriteLine();
