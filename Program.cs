@@ -1,9 +1,13 @@
-﻿using System.Runtime.InteropServices;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Runtime.InteropServices;
 
 namespace ACT01_CAFETERIA
 {
     //creamos la clase principal de Bebidas
-     class Bebida
+     public class Bebida
     {
         private string nombre;
         private string tamaño;
@@ -38,6 +42,37 @@ namespace ACT01_CAFETERIA
         }
 
         //metodo para mostrar las descripciones
+        public string Descripcion()
+        {
+            return "Esto es un " + nombre + " de tamaño " + tamaño +" con un costo de $" + precio;
+        }
+    }
 
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Bebida bebida1 = new Bebida("Latte", "Grande", 85);
+            Bebida bebida2 = new Bebida("Capuccino", "Mediano", 70);
+            Bebida bebida3 = new Bebida("Mocha", "Chico", 60);
+
+            //aplicamos el % de descuento
+            bebida1.Descuento(10);
+            bebida2.Descuento(25);
+            bebida3.Descuento(35);
+
+            //retornamos
+
+            bebida1.preparar();
+            bebida1.Descripcion();
+
+            bebida2.preparar();
+            bebida2.Descripcion();
+
+            bebida3.preparar();
+            bebida3.Descripcion();
+
+            Console.ReadKey();
+        }
     }
 }
